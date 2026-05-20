@@ -9,10 +9,11 @@ import mistakes
 import corrections
 import elongated
 import non_speech_sounds
+import POS
 
 
 def main():
-    text = load_file("texts/024.txt")
+    text = load_file("texts/016.txt")
 
     duration.run(text)
     avg_duration.run(text)
@@ -23,6 +24,7 @@ def main():
     corrections.run(text)
     elongated.run(text)
     non_speech_sounds.run(text)
+    POS.run(text)
 
 
 if __name__ == "__main__":
